@@ -32,6 +32,8 @@ htmlcov/
 .DS_Store
 *.log
 
+*.csv
+
 # Provider data, cached responses and data-bearing generated output
 /data/*
 !/data/events/
@@ -57,10 +59,5 @@ htmlcov/
 *.zip
 *.gz
 *.tar
-*.csv
-!/data/events/terms.csv
-!/data/events/sectors.csv
-!/data/history/spinoffs.csv
-!/data/pit/sector_updates.csv
 **/dashboard.html
 **/report.html

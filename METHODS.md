@@ -215,7 +215,7 @@ all survivorship bias in the original market universe.
 
 The preceding last-mark method is the archived mark_results baseline.
 The current experiment uses the [deal evidence](data/events/SOURCES.md)
-and [valuation ledger](data/events/payouts.csv). For cash C and exchange
+and local valuation ledger in data/events/payouts.csv. For cash C and exchange
 ratio h per original share, use the first post-target US close S of the
 successor and last unadjusted target close P. The event return is
 (C + h S) / P − 1. This is applied once to signed holdings. Using adjusted
